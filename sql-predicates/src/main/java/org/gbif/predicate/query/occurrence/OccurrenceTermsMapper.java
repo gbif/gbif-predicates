@@ -95,8 +95,8 @@ public class OccurrenceTermsMapper implements SQLTermsMapper<SearchParameter> {
     eventsMap.put(EventSearchParameter.ISLAND_GROUP, DwcTerm.islandGroup);
     eventsMap.put(EventSearchParameter.GEOREFERENCED_BY, DwcTerm.georeferencedBy);
     eventsMap.put(EventSearchParameter.HIGHER_GEOGRAPHY, DwcTerm.higherGeography);
-    eventsMap.put(EventSearchParameter.MARINE_REGION, GbifTerm.marineRegion);
-    eventsMap.put(EventSearchParameter.KBA_SITE_ID, GbifTerm.kbaSiteId);
+    eventsMap.put(EventSearchParameter.MARINE_REGION_ID, GbifTerm.marineRegionID);
+    eventsMap.put(EventSearchParameter.KBA_SITE_ID, GbifTerm.kbaSiteID);
     eventsMap.put(EventSearchParameter.FIELD_NUMBER, DwcTerm.fieldNumber);
     eventsMap.put(EventSearchParameter.GBIF_ID, GbifTerm.gbifID);
     eventsMap.put(EventSearchParameter.EVENT_TYPE, DwcTerm.eventType);
@@ -203,8 +203,8 @@ public class OccurrenceTermsMapper implements SQLTermsMapper<SearchParameter> {
     arrayMap.put(OccurrenceSearchParameter.PROJECT_ID, DwcTerm.projectID);
     arrayMap.put(OccurrenceSearchParameter.GEOREFERENCED_BY, DwcTerm.georeferencedBy);
     arrayMap.put(OccurrenceSearchParameter.HIGHER_GEOGRAPHY, DwcTerm.higherGeography);
-    arrayMap.put(OccurrenceSearchParameter.MARINE_REGION, GbifTerm.marineRegion);
-    arrayMap.put(OccurrenceSearchParameter.KBA_SITE_ID, GbifTerm.kbaSiteId);
+    arrayMap.put(OccurrenceSearchParameter.MARINE_REGION_ID, GbifTerm.marineRegionID);
+    arrayMap.put(OccurrenceSearchParameter.KBA_SITE_ID, GbifTerm.kbaSiteID);
     arrayMap.put(OccurrenceSearchParameter.ASSOCIATED_SEQUENCES, DwcTerm.associatedSequences);
     arrayMap.put(OccurrenceSearchParameter.DNA_SEQUENCE_ID, GbifTerm.dnaSequenceID);
     arrayMap.put(OccurrenceSearchParameter.MEASUREMENT_TYPE, DwcTerm.measurementType);
@@ -227,8 +227,8 @@ public class OccurrenceTermsMapper implements SQLTermsMapper<SearchParameter> {
     arrayMap.put(EventSearchParameter.SAMPLING_PROTOCOL, DwcTerm.samplingProtocol);
     arrayMap.put(EventSearchParameter.GEOREFERENCED_BY, DwcTerm.georeferencedBy);
     arrayMap.put(EventSearchParameter.HIGHER_GEOGRAPHY, DwcTerm.higherGeography);
-    arrayMap.put(EventSearchParameter.MARINE_REGION, GbifTerm.marineRegion);
-    arrayMap.put(EventSearchParameter.KBA_SITE_ID, GbifTerm.kbaSiteId);
+    arrayMap.put(EventSearchParameter.MARINE_REGION_ID, GbifTerm.marineRegionID);
+    arrayMap.put(EventSearchParameter.KBA_SITE_ID, GbifTerm.kbaSiteID);
     arrayMap.put(EventSearchParameter.PROJECT_ID, DwcTerm.projectID);
 
     ARRAY_STRING_TERMS = Collections.unmodifiableMap(arrayMap);
