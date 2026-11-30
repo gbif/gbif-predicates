@@ -80,6 +80,7 @@ public class SQLColumnsUtils {
           DwcTerm.identifiedBy,
           DwcTerm.georeferencedBy,
           DwcTerm.higherGeography,
+          GbifTerm.marineRegion,
           DwcTerm.preparations,
           DwcTerm.samplingProtocol);
 
@@ -200,6 +201,7 @@ public class SQLColumnsUtils {
         || DwcTerm.samplingProtocol == term
         || DwcTerm.georeferencedBy == term
         || DwcTerm.higherGeography == term
+        || GbifTerm.marineRegion == term
         || DwcTerm.associatedSequences == term
         || DwcTerm.projectID == term
         || GbifTerm.lithostratigraphy == term
