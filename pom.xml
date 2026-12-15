@@ -10,7 +10,7 @@
 
   <groupId>org.gbif.predicates</groupId>
   <artifactId>predicates-parent</artifactId>
-  <version>2.2.9-mr-SNAPSHOT</version>
+  <version>2.2.9-SNAPSHOT</version>
   <packaging>pom</packaging>
 
   <modules>
@@ -61,8 +61,8 @@
     <project.reporting.outputEncoding>${encoding}</project.reporting.outputEncoding>
     <project.resources.sourceEncoding>${encoding}</project.resources.sourceEncoding>
 
-    <gbif-api.version>2.4.32-mr-SNAPSHOT</gbif-api.version>
-    <dwc-api.version>2.1.17-mr-SNAPSHOT</dwc-api.version>
+    <gbif-api.version>2.4.32-SNAPSHOT</gbif-api.version>
+    <dwc-api.version>2.1.17-SNAPSHOT</dwc-api.version>
 
     <!-- Logging -->
     <slf4j.version>2.0.17</slf4j.version>
